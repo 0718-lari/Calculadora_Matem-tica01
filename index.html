@@ -15,6 +15,7 @@
             <option value="altura">Altura</option>
             <option value="distancia">Distância</option>
             <option value="angulo">Ângulo</option>
+            <option value="hipotenusa">Hipotenusa</option>
         </select>
 
         <label>Convenção do triângulo:</label>
@@ -23,6 +24,14 @@
             <option value="caderno">Distância = cateto oposto</option>
         </select>
 
+        <div id="visualizacao-triangulo">
+            <div id="triangulo-fundo">
+                <span id="valor-oposto" class="valor-triangulo">?</span>
+                <span id="valor-adjacente" class="valor-triangulo">?</span>
+                <span id="valor-angulo" class="valor-triangulo">?</span>
+                <span id="valor-hipotenusa" class="valor-triangulo">?</span>
+            </div>
+        </div>
         <div id="inputs"></div>
         
         <button id="calculFar">Calcular</button>
