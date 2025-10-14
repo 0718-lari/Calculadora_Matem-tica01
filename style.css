@@ -38,7 +38,7 @@ label {
 
 select,
 input {
-    /* Ajustado para 90% e centralizado */
+    /* Ajustado para 90% e centralizado no Desktop/Telas Maiores */
     width: 90%; 
     padding: 12px;
     margin: 10px auto; 
@@ -95,7 +95,7 @@ button:hover {
 #triangulo-fundo {
     width: 100%;
     height: 100%;
-    background-image: url('triag_ret3.png'); 
+    background-image: url('triangulo.png'); 
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
@@ -113,7 +113,7 @@ button:hover {
     display: none; 
 }
 
-/* POSICIONAMENTO CORRIGIDO FINAL */
+/* POSICIONAMENTO DO TRIÂNGULO */
 
 /* Altura = Cateto Oposto (Lado Vertical BC) */
 #valor-oposto {
@@ -142,32 +142,31 @@ button:hover {
     transform: rotate(-30deg); 
 }
 
+/* ------------------------------------------- */
+/* AJUSTES DE RESPONSIVIDADE (CELULAR) */
+/* ------------------------------------------- */
 
 @media(max-width:480px) {
     h1 {
         font-size: 1.2rem;
+        /* Garante que o título tenha espaço nas laterais */
         padding: 0 10px;
     }
 
     .container {
+        /* Padding simples e adequado para telas menores */
         padding: 16px;
     }
     
     select,
     input {
-        width: 95%;
-        margin: 5px auto;
-    }
-
-    select,
-    input,
-    button {
+        /* Aumenta a largura no celular para ocupar mais espaço, mantendo a centralização */
+        width: 95%; 
+        margin: 10px auto;
         font-size: 1rem;
     }
 
-    #valor-hipotenusa{
-        top: 30%;
-        right: 10%;
-        transform: rotate(-30deg);
-    } 
+    button {
+        font-size: 1rem;
+    }
 }
