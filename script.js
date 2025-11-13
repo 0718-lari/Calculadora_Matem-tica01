@@ -195,4 +195,4 @@ convSelect.addEventListener('change', atualizarCampos);
 btnCalcular.addEventListener('click', calcular);
 
 // Inicializa campos
-atualizarCampos();
+atualizarCampos(); 
